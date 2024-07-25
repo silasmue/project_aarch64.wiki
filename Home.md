@@ -26,5 +26,5 @@ make install-target-libgcc
 ```
 
 # Problems
-Be very careful with matching versions and research for valid combinations of Binutils/GCC for the cross-compiler and watch out that you GCC version matches the GCC version you want to compile. If you encounter errors with the some libraies for example missing headers probably you have some issues with matching versions.
-Another error I encountered is libgcc not found. That error occurs when you use the precompiled `aarch64-elf-gcc` of Ubuntu without libgcc.
+- Be very careful with matching versions and research for valid combinations of Binutils/GCC for the cross-compiler and watch out that you GCC version matches the GCC version you want to compile. If you encounter errors with the some libraies for example missing headers probably you have some issues with matching versions.
+- Another error I encountered is libgcc not found. That error occurs when you use the precompiled `aarch64-elf-gcc` of Ubuntu without libgcc.
