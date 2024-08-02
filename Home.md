@@ -1,11 +1,25 @@
 # Building the cross-compiler
 I build the cross compiler using the resources in provided in the [OSDevWiki](https://wiki.osdev.org/GCC_Cross-Compiler). Important is that the version of GCC matches the version of GCC installed on your system.
 For my run I used:
-- GCC version 11.4 (host-system PopOS 22.04, installed via apt)
-- GCC cross compiler 11.4
-- Binutils cross compiler 2.38
+- GCC version 14.1.1 (host-system Fedora 41rc)
+- GCC cross compiler 14.2
+- Binutils cross compiler 2.42
+- GDB 14.2
 
 Check the table on [OSDevWiki](https://wiki.osdev.org/Cross-Compiler_Successful_Builds) for matching versions of Binutils and GCC.
+
+Before Build:
+```
+tar -xvf binutils*.tar.xz
+tar -xvf gcc*.tar.xz
+tar -xvf gdb*.tar.xz
+```
+
+GCC contrib:
+```
+cd gcc*
+contrib/download_prerequisites
+```
 
 First compile Binutils:
 ```
