@@ -4,7 +4,6 @@ For my run I used:
 - GCC version 14.1.1 (host-system Fedora 41rc)
 - GCC cross compiler 14.2
 - Binutils cross compiler 2.42
-- GDB 14.2
 
 Check the table on [OSDevWiki](https://wiki.osdev.org/Cross-Compiler_Successful_Builds) for matching versions of Binutils and GCC.
 
