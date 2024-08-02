@@ -2,7 +2,7 @@
 I build the cross compiler using the resources in provided in the [OSDevWiki](https://wiki.osdev.org/GCC_Cross-Compiler). Important is that the version of GCC matches the version of GCC installed on your system.
 For my run I used:
 - GCC version 14.1.1 (host-system Fedora 41rc)
-- GCC cross compiler 14.2
+- GCC cross compiler 14.1
 - Binutils cross compiler 2.42
 
 Check the table on [OSDevWiki](https://wiki.osdev.org/Cross-Compiler_Successful_Builds) for matching versions of Binutils and GCC.
