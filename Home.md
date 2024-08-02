@@ -9,6 +9,9 @@ For my run I used:
 Check the table on [OSDevWiki](https://wiki.osdev.org/Cross-Compiler_Successful_Builds) for matching versions of Binutils and GCC.
 
 Before Build:
+Update your system to prevent weird errors.
+
+Unzip:
 ```
 tar -xvf binutils*.tar.xz
 tar -xvf gcc*.tar.xz
